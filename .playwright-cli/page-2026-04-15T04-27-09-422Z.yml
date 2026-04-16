@@ -1,0 +1,99 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "AI Mind Nest" [ref=e4] [cursor=pointer]:
+        - /url: /zh
+      - navigation [ref=e5]:
+        - link "发现" [ref=e6] [cursor=pointer]:
+          - /url: /zh/discover
+        - link "夜间焦虑" [ref=e7] [cursor=pointer]:
+          - /url: /zh/night-anxiety
+        - link "失恋恢复" [ref=e8] [cursor=pointer]:
+          - /url: /zh/breakup-recovery
+        - link "文章" [ref=e9] [cursor=pointer]:
+          - /url: /zh/blog
+        - link "定价" [ref=e10] [cursor=pointer]:
+          - /url: /zh/pricing
+        - link "安全边界" [ref=e11] [cursor=pointer]:
+          - /url: /zh/safety
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "en" [ref=e14] [cursor=pointer]:
+            - /url: /en/app
+          - link "zh" [ref=e15] [cursor=pointer]:
+            - /url: /zh/app
+          - link "es" [ref=e16] [cursor=pointer]:
+            - /url: /es/app
+        - link "登录" [ref=e17] [cursor=pointer]:
+          - /url: /zh/auth
+        - link "开始一次梳理" [ref=e18] [cursor=pointer]:
+          - /url: /zh/app
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - paragraph [ref=e21]: 引导式 session
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - img [ref=e25]
+            - text: 私密开始
+          - heading "几分钟内，完成一次有引导的情绪梳理。" [level=1] [ref=e28]
+          - paragraph [ref=e29]: 这个流程只服务于非危机场景的情绪支持。如果出现自伤或危机语言，我们会停止普通流程并提示你寻求人类帮助。
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - paragraph [ref=e32]: 选择主题
+              - generic [ref=e33]:
+                - button "夜间焦虑" [pressed] [ref=e34]:
+                  - img [ref=e35]
+                  - text: 夜间焦虑
+                - button "失恋恢复" [ref=e37]
+            - generic [ref=e38]:
+              - paragraph [ref=e39]: 现在更接近哪种感受？
+              - generic [ref=e40]:
+                - button "紧绷" [pressed] [ref=e41]:
+                  - img [ref=e42]
+                  - text: 紧绷
+                - button "沉重" [ref=e44]
+                - button "麻木" [ref=e45]
+                - button "脆弱" [ref=e46]
+                - button "卡住了" [ref=e47]
+                - button "停不下来" [ref=e48]
+            - generic [ref=e49]:
+              - generic [ref=e50]: 什么最牵动你？
+              - combobox "什么最牵动你？" [ref=e51]:
+                - option "睡前脑子停不下来" [selected]
+                - option "一直回放没做完的事"
+                - option "身体紧绷加上停不下来的刷屏"
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - generic [ref=e54]: 现在强度有多高？
+                - generic [ref=e55]: 3/5
+              - slider "现在强度有多高？ 3/5" [ref=e56]: "3"
+            - generic [ref=e57]:
+              - generic [ref=e58]: 用你自己的话说出来
+              - textbox "用你自己的话说出来" [ref=e59]:
+                - /placeholder: 我一躺下脑子就停不下来……
+            - button "开始一次私密梳理" [disabled] [ref=e60]:
+              - text: 开始一次私密梳理
+              - img [ref=e61]
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: 本次结果
+          - generic [ref=e65]: 你会得到一段情绪摘要、一个 grounding 动作、一个 journaling prompt，以及一句更稳的收尾念头。
+  - contentinfo [ref=e66]:
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - paragraph [ref=e69]: AI Mind Nest
+        - paragraph [ref=e70]: 为难熬的夜晚和情绪时刻提供情绪支持与引导式梳理。不是治疗，不是医疗建议，也不是危机干预。
+      - generic [ref=e71]:
+        - link "应用" [ref=e72] [cursor=pointer]:
+          - /url: /zh/app
+        - link "记录" [ref=e73] [cursor=pointer]:
+          - /url: /zh/journal
+        - link "定价" [ref=e74] [cursor=pointer]:
+          - /url: /zh/pricing
+        - link "安全边界" [ref=e75] [cursor=pointer]:
+          - /url: /zh/safety
+        - link "文章" [ref=e76] [cursor=pointer]:
+          - /url: /zh/blog
+  - button "Open Next.js Dev Tools" [ref=e82] [cursor=pointer]:
+    - img [ref=e83]
+  - alert [ref=e86]

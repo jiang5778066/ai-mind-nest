@@ -1,0 +1,91 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "AI Mind Nest" [ref=e4] [cursor=pointer]:
+        - /url: /zh
+      - navigation [ref=e5]:
+        - link "发现" [ref=e6] [cursor=pointer]:
+          - /url: /zh/discover
+        - link "夜间焦虑" [ref=e7] [cursor=pointer]:
+          - /url: /zh/night-anxiety
+        - link "失恋恢复" [ref=e8] [cursor=pointer]:
+          - /url: /zh/breakup-recovery
+        - link "文章" [ref=e9] [cursor=pointer]:
+          - /url: /zh/blog
+        - link "定价" [active] [ref=e10] [cursor=pointer]:
+          - /url: /zh/pricing
+        - link "安全边界" [ref=e11] [cursor=pointer]:
+          - /url: /zh/safety
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "en" [ref=e14] [cursor=pointer]:
+            - /url: /en/pricing
+          - link "zh" [ref=e15] [cursor=pointer]:
+            - /url: /zh/pricing
+          - link "es" [ref=e16] [cursor=pointer]:
+            - /url: /es/pricing
+        - link "登录" [ref=e17] [cursor=pointer]:
+          - /url: /zh/auth
+        - link "开始一次梳理" [ref=e18] [cursor=pointer]:
+          - /url: /zh/app
+  - main [ref=e83]:
+    - generic [ref=e84]:
+      - paragraph [ref=e85]: Freemium 月付
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - paragraph [ref=e88]: 免费版
+          - heading "$0" [level=1] [ref=e89]
+          - paragraph [ref=e90]: 足够先感受这套情绪流程是否适合你。
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - img [ref=e93]
+              - generic [ref=e95]: 匿名首次体验
+            - generic [ref=e96]:
+              - img [ref=e97]
+              - generic [ref=e99]: 两个引导式主题流程
+            - generic [ref=e100]:
+              - img [ref=e101]
+              - generic [ref=e103]: 每周有限的私密反思次数
+            - generic [ref=e104]:
+              - img [ref=e105]
+              - generic [ref=e107]: 设备本地 journal 历史
+          - link "免费开始" [ref=e109] [cursor=pointer]:
+            - /url: /zh/app
+        - generic [ref=e110]:
+          - paragraph [ref=e111]: 高级版
+          - heading "$18/月" [level=2] [ref=e112]
+          - paragraph [ref=e113]: 给想长期记录、持续整理、形成节奏的用户。
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - img [ref=e116]
+              - generic [ref=e118]: 无限 guided session
+            - generic [ref=e119]:
+              - img [ref=e120]
+              - generic [ref=e122]: 每周情绪总结
+            - generic [ref=e123]:
+              - img [ref=e124]
+              - generic [ref=e126]: 完整反思历史和模式标签
+            - generic [ref=e127]:
+              - img [ref=e128]
+              - generic [ref=e130]: 更深的主题化 prompts
+          - button "Unlock premium" [disabled] [ref=e133]
+          - paragraph [ref=e134]: 补齐 Stripe 环境变量后即可启用真实结账。
+  - contentinfo [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - paragraph [ref=e65]: AI Mind Nest
+        - paragraph [ref=e66]: 为难熬的夜晚和情绪时刻提供情绪支持与引导式梳理。不是治疗，不是医疗建议，也不是危机干预。
+      - generic [ref=e67]:
+        - link "应用" [ref=e68] [cursor=pointer]:
+          - /url: /zh/app
+        - link "记录" [ref=e69] [cursor=pointer]:
+          - /url: /zh/journal
+        - link "定价" [ref=e70] [cursor=pointer]:
+          - /url: /zh/pricing
+        - link "安全边界" [ref=e71] [cursor=pointer]:
+          - /url: /zh/safety
+        - link "文章" [ref=e72] [cursor=pointer]:
+          - /url: /zh/blog
+  - button "Open Next.js Dev Tools" [ref=e78] [cursor=pointer]:
+    - img [ref=e79]
+  - alert [ref=e82]: 定价 | AI Mind Nest

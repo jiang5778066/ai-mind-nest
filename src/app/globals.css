@@ -1,0 +1,180 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --marketing-bg: #080706;
+  --marketing-surface: #13100e;
+  --marketing-surface-soft: #1b1714;
+  --marketing-surface-mist: rgba(20, 16, 14, 0.76);
+  --marketing-ink: #f4ece2;
+  --marketing-soft: #c7b8aa;
+  --marketing-muted: #8d8177;
+  --marketing-line: rgba(244, 236, 226, 0.13);
+  --marketing-line-strong: rgba(244, 236, 226, 0.24);
+  --marketing-accent: #b88c4e;
+  --marketing-accent-strong: #e0bb7c;
+  --marketing-plum: #362633;
+  --marketing-danger: #cf7c6c;
+  --marketing-shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+
+  --product-bg: #f3ede5;
+  --product-surface: #fffaf3;
+  --product-surface-soft: #ece3d7;
+  --product-surface-muted: #f8f1e6;
+  --product-ink: #1f1812;
+  --product-soft: #5f544a;
+  --product-muted: #87796c;
+  --product-line: #d8cdc0;
+  --product-line-strong: #bfb1a0;
+  --product-accent: #a57a3d;
+  --product-accent-strong: #7c5825;
+  --product-danger: #b86254;
+  --product-shadow: 0 14px 36px rgba(31, 24, 18, 0.08);
+}
+
+@theme inline {
+  --font-display: "Libre Bodoni", "Bodoni 72", "Didot", serif;
+  --font-sans: "Public Sans", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 18% 10%, rgba(184, 140, 78, 0.1), transparent 18%),
+    radial-gradient(circle at 82% 8%, rgba(54, 38, 51, 0.24), transparent 18%),
+    linear-gradient(180deg, #0b0908 0%, #090807 42%, #080706 100%);
+  color: var(--marketing-ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 140px 140px;
+  mask-image: radial-gradient(circle at center, black 38%, transparent 100%);
+  opacity: 0.55;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease,
+    opacity 180ms ease;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: rgba(224, 187, 124, 0.22);
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--marketing-accent-strong) 82%, white);
+  outline-offset: 3px;
+}
+
+.marketing-main {
+  position: relative;
+  color: var(--marketing-ink);
+}
+
+.marketing-main::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 38rem;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(184, 140, 78, 0.16), transparent 18%),
+    radial-gradient(circle at 80% 10%, rgba(54, 38, 51, 0.4), transparent 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 72%);
+}
+
+.product-main {
+  position: relative;
+  color: var(--product-ink);
+  background:
+    linear-gradient(
+      180deg,
+      rgba(20, 16, 14, 0.94) 0,
+      rgba(20, 16, 14, 0.94) 4.75rem,
+      rgba(232, 224, 214, 0.9) 9rem,
+      var(--product-bg) 14rem,
+      var(--product-bg) 100%
+    );
+}
+
+.product-main::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 9rem;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 22%, rgba(184, 140, 78, 0.1), transparent 18%),
+    radial-gradient(circle at 82% 16%, rgba(54, 38, 51, 0.18), transparent 16%);
+}
+
+.prose-flow > * + * {
+  margin-top: 1.15rem;
+}
+
+.editorial-copy > * + * {
+  margin-top: 1.45rem;
+}
+
+.marketing-copy > * + * {
+  margin-top: 1.35rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
